@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>💖 Noor 💖</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:hidden;
+
+background:linear-gradient(to bottom,#f7d7ff,#d89dff,#8f3dff);
+
+}
+
+.container{
+
+text-align:center;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(12px);
+
+padding:45px;
+
+border-radius:30px;
+
+box-shadow:0 0 40px rgba(0,0,0,.3);
+
+max-width:850px;
+
+}
+
+h1{
+
+font-size:55px;
+
+color:white;
+
+text-shadow:0 0 20px hotpink;
+
+margin-bottom:25px;
+
+animation:beat 1s infinite;
+
+}
+
+p{
+
+font-size:28px;
+
+color:white;
+
+line-height:2;
+
+}
+
+.heart{
+
+font-size:110px;
+
+animation:beat 1s infinite;
+
+}
+
+@keyframes beat{
+
+0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+
+}
+
+.floating{
+
+position:absolute;
+
+font-size:35px;
+
+animation:up 8s linear infinite;
+
+pointer-events:none;
+
+}
+
+@keyframes up{
+
+0%{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120px);
+
+opacity:0;
+
+}
+
+}
+
+.kitty{
+
+position:absolute;
+
+font-size:80px;
+
+animation:move 3s ease-in-out infinite;
+
+}
+
+.left{
+
+left:25px;
+
+top:25px;
+
+}
+
+.right{
+
+right:25px;
+
+bottom:25px;
+
+}
+
+@keyframes move{
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="kitty left">🎀 😺 🎀</div>
+
+<div class="kitty right">🎀 😺 🎀</div>
+
+<div class="container">
+
+<div class="heart"> ❤️ </div>
+
+<h1>
+
+
+</h1>
+
+<p>
+
+ يا نُورُ، يا نُورَ عَيْني، يا مُهجةَ الفُؤ，
+في يومِ ميلادِكِ أزهرَ الدهرُ بعدَ سُهادِ.
+أنتِ الضياءُ إذا تلبَّدَتِ الليالي، وأنتِ مُنى الفؤadِ，
+فدامَ عُمرُكِ سعادةً، ودامَ حُسنُكِ عيدًا لا يُضاهيهِ أعيادُ. <br><br>
+
+  <br><br>
+
+  ✨ Mommy ✨<br><br>
+
+🎂 عيد ميلاد سعيد يا زوجتي الغالية 🎂
+
+</p>
+
+</div>
+
+<script>
+
+setInterval(()=>{
+
+const h=document.createElement("div");
+
+h.className="floating";
+
+const arr=["💖","💕","💗","💞","🌸","✨","🎀"];
+
+h.innerHTML=arr[Math.floor(Math.random()*arr.length)];
+
+h.style.left=Math.random()*100+"%";
+
+h.style.fontSize=(20+Math.random()*40)+"px";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+
+h.remove();
+
+},8000);
+
+},250);
+
+</script>
+
+</body>
+
+</html>
